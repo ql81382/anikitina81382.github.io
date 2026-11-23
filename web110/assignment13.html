@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>Assignment 13 - Databases and SQL</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+ <h1>Assignment 13 - Databases and SQL</h1>
+
+    <h2>Single-Table SELECT Statements</h2>
+    <p>
+        In this activity, I practiced using SQL SELECT
+        statements to retrieve, filter, sort, and count
+        information from a database table.
+    </p>
+
+    <ul>
+        <li><code>SELECT * FROM CUSTOMERS;</code></li>
+
+        <li><code>
+            SELECT CustomerID, CustomerName
+            FROM CUSTOMERS;
+        </code></li>
+
+        <li><code>
+            SELECT CustomerName, Address, City, PostalCode
+            FROM CUSTOMERS
+            WHERE Country = 'UK';
+        </code></li>
+
+        <li><code>
+            SELECT ContactName, CustomerName
+            FROM CUSTOMERS
+            ORDER BY ContactName ASC;
+        </code></li>
+
+        <li><code>
+            SELECT COUNT(*) AS TotalCustomers
+            FROM CUSTOMERS;
+        </code></li>
+
+        <li><code>
+            SELECT Country, COUNT(*) AS CustomerCount
+            FROM CUSTOMERS
+            GROUP BY Country;
+        </code></li>
+
+        <li><code>
+            SELECT Country, COUNT(*) AS CustomerCount
+            FROM CUSTOMERS
+            GROUP BY Country
+            ORDER BY CustomerCount DESC, Country ASC;
+        </code></li>
+
+        <li><code>
+            SELECT Country, COUNT(*) AS CustomerCount
+            FROM CUSTOMERS
+            GROUP BY Country
+            HAVING COUNT(*) &gt; 10
+            ORDER BY CustomerCount DESC, Country ASC;
+        </code></li>
+    </ul>
+
+    <h2>INSERT, UPDATE, and DELETE Statements</h2>
+    <p>
+        In this activity, I practiced adding new records,
+        updating existing information, and deleting
+        records from database tables.
+    </p>
+
+    <ul>
+        <li><code>
+            INSERT INTO Shippers (ShipperID, ShipperName, Phone)
+            VALUES (4, 'On Time Delivery', '(503) 555 0123');
+        </code></li>
+
+        <li><code>
+            UPDATE Products
+            SET Price = Price + 1;
+        </code></li>
+
+        <li><code>
+            UPDATE Products
+            SET Price = Price - 1;
+        </code></li>
+
+        <li><code>
+            UPDATE Shippers
+            SET ShipperName = 'On-Time Delivery'
+            WHERE ShipperID = 4;
+        </code></li>
+
+        <li><code>
+            DELETE FROM Shippers
+            WHERE ShipperID = 4;
+        </code></li>
+    </ul>
+
+    <h2>What I Learned</h2>
+    <p>
+        In this assignment, I learned how databases organize information and how SQL statements are used to work with data. I practiced using SELECT to find information, WHERE to filter records, and ORDER BY to sort results. I also learned how INSERT, UPDATE, and DELETE can add, change, or remove records from a table. These skills can be useful in my current job in transportation because databases can help organize information about drivers, customers, shipments, and deliveries. I can also use this knowledge in my future web design career when creating websites that store and manage data.</p>
+    <p><a href="index.html">Back to WEB110 Home</a></p>
+</body>
+</html>
