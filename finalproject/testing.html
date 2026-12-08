@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Accessibility Testing | WEB110 Final Project</title>
+<link rel="stylesheet" href="finalproject.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header>
+    <h1>Accessibility Testing</h1>
+    <p>Tools, manual checks, and useful resources</p>
+</header>
+<nav aria-label="Main navigation">
+    <a href="home.html">Home</a>
+    <a href="design.html">Accessible Design</a>
+    <a href="testing.html" aria-current="page">Testing &amp; Resources</a>
+</nav>
+<main id="main" tabindex="-1">
+    <section>
+        <h2>Automated testing tools</h2>
+        <p>Automated tools can identify common accessibility problems, such as missing alternative text, low contrast, and some structural errors. They are useful starting points, but they cannot guarantee that a website is fully accessible.</p>
+        <ul>
+            <li><a href="https://wave.webaim.org/">WAVE</a> — visual accessibility evaluation.</li>
+            <li><a href="https://developer.chrome.com/docs/lighthouse/overview/">Google Lighthouse</a> — accessibility and other website audits.</li>
+            <li><a href="https://validator.w3.org/">W3C HTML Validator</a> — checks HTML markup validity.</li>
+        </ul>
+    </section>
+    <section>
+        <h2>Manual testing checklist</h2>
+        <ol>
+            <li>Navigate the website using only the Tab, Shift+Tab, and Enter keys.</li>
+            <li>Check that keyboard focus is visible and navigation follows a logical order.</li>
+            <li>Zoom the browser to 200% and check that content remains readable.</li>
+            <li>Review image alternative text and heading structure.</li>
+            <li>Use a screen reader to check how the page is announced.</li>
+            <li>Check the contrast between text and its background.</li>
+        </ol>
+    </section>
+    <section>
+        <h2>Conclusion</h2>
+        <p>During this project, I explored how web accessibility can improve the experience of people with different abilities. I learned that accessible design involves more than attractive colors and layouts. It also requires meaningful HTML, readable text, keyboard navigation, and careful testing. In my future career as a graphic and web designer, I can apply these techniques to create professional websites that are more inclusive and user-friendly.</p>
+    </section>
+    <section>
+        <h2>References and further reading</h2>
+        <ul>
+            <li><a href="https://www.w3.org/WAI/fundamentals/accessibility-intro/">W3C Web Accessibility Initiative: Introduction to Web Accessibility</a></li>
+            <li><a href="https://www.w3.org/TR/WCAG22/">W3C: Web Content Accessibility Guidelines (WCAG) 2.2</a></li>
+            <li><a href="https://webaim.org/resources/contrastchecker/">WebAIM Contrast Checker</a></li>
+        </ul>
+    </section>
+</main>
+<footer>
+    <p>Anna Nikitina | WEB110 Final Project | Harper College</p>
+    <a href="../index.html">Back to WEB110 assignments</a>
+</footer>
+</body>
+</html>

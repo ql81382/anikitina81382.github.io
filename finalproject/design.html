@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Accessible Web Design | WEB110 Final Project</title>
+<link rel="stylesheet" href="finalproject.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header>
+    <h1>Accessible Web Design</h1>
+    <p>Practical techniques for inclusive websites</p>
+</header>
+<nav aria-label="Main navigation">
+    <a href="home.html">Home</a>
+    <a href="design.html" aria-current="page">Accessible Design</a>
+    <a href="testing.html">Testing &amp; Resources</a>
+</nav>
+<main id="main" tabindex="-1">
+    <section>
+        <h2>Color contrast and typography</h2>
+        <p>Good contrast makes text easier to read. WCAG recommends a minimum contrast ratio of 4.5:1 for normal text and 3:1 for large text at Level AA. Designers should also use readable fonts, comfortable spacing, and layouts that adapt to different screen sizes. Color should not be the only way to communicate information.</p>
+        <div class="example">
+            <strong>Design example:</strong> Blue text on a light background provides a clear visual contrast.
+        </div>
+    </section>
+    <section>
+        <h2>Alternative text for images</h2>
+        <p>Alternative text describes the purpose or meaning of an informative image for people who cannot see it. Decorative images should generally have empty alternative text so screen readers can skip them.</p>
+        <h3>Raster image (JPG)</h3>
+        <figure>
+            <img src="raster-image.jpg" alt="Futuristic blue computer network with digital screens, glowing connections, and the title WEB110." style="max-width: 100%; height: auto;">
+            <figcaption>Raster image with descriptive alternative text.</figcaption>
+        </figure>
+        <div class="example" style="overflow-wrap: anywhere;">
+            <code>&lt;img src="raster-image.jpg" alt="Futuristic blue computer network with digital screens, glowing connections, and the title WEB110."&gt;</code>
+        </div>
+        <h3>Vector image (SVG)</h3>
+        <figure>
+            <img src="vector-image.svg" alt="Blue WEB 110 lettering on a gray rectangular background." style="max-width: 100%; height: auto;">
+            <figcaption>Vector image (SVG) with descriptive alternative text.</figcaption>
+        </figure>
+        <div class="example" style="overflow-wrap: anywhere;">
+            <code>&lt;img src="vector-image.svg" alt="Blue WEB 110 lettering on a gray rectangular background."&gt;</code>
+        </div>
+        <p>These examples demonstrate how alternative text makes both raster and vector images accessible to screen reader users.</p>
+    </section>
+    <section>
+        <h2>Keyboard navigation and semantic HTML</h2>
+        <p>Some visitors navigate using the Tab key instead of a mouse. Links and controls should be reachable and have visible focus indicators. Semantic elements such as header, nav, main, and footer help assistive technology understand the page structure. Headings should follow a logical order.</p>
+    </section>
+    <section>
+        <h2>Accessible multimedia</h2>
+
+        <p>Videos should include accurate captions for speech and important sounds. Audio content should have a transcript, and important visual information in videos should be described when needed. Avoid automatically playing distracting media.</p>
+
+        <h3>Introduction to Web Accessibility and W3C Standards</h3>
+
+        <p>This video explains why web accessibility matters and introduces the four WCAG principles.</p>
+
+        <iframe
+            src="https://www.youtube-nocookie.com/embed/20SHvU2PKsM?cc_load_policy=1"
+            title="Introduction to Web Accessibility and W3C Standards"
+            width="560"
+            height="315"
+            loading="lazy"
+            style="width: 100%; height: auto; aspect-ratio: 16 / 9; border: 0;"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+        </iframe>
+
+        <p>
+            Source: W3C Web Accessibility Initiative.
+            <a href="https://www.w3.org/WAI/videos/standards-and-benefits/">
+                Read the video transcript and descriptions
+            </a>
+            or
+            <a href="https://www.youtube.com/watch?v=20SHvU2PKsM">
+                watch on YouTube
+            </a>.
+        </p>
+        <p>Next, learn about
+            <a href="testing.html">accessibility testing tools</a>.
+        </p>
+    </section>
+</main>
+
+<footer>
+    <p>Anna Nikitina | WEB110 Final Project | Harper College</p>
+    <a href="../index.html">Back to WEB110 assignments</a>
+</footer>
+
+</body>
+</html>
